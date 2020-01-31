@@ -52,17 +52,22 @@ Image!!!!
 3. Translate attributes
 4. Save all the images in the folder named images (all images regardless of Tag Library are in the same folder)
 5. Make a “commit” to GitHub and the Documentation Team will make the accept and add it to the repository and make the transformations needed for the resulting documents
+
 ## Workflow for updating a Tag Library
+
 * Follow the instructions for Github [Ruth Tillman's GitHub guideline](https://gist.github.com/ruthtillman/f568578f9bb2d3b49fc26b5967f4e234 )
 * When adding new elements and/or attributes new files or new <div> elements needs to be created. Follow the instructions in the section named “Workflow for creating a Tag Library”. 
 * _Placeholder for text regarding how the updated is pointed out!_
 * The pdf and html stored in GitHub will be renamed by the schema team and saved as the old version. The XML-documents will have all changes in them.
+
 1. Update the main document and its content
-2.  Update elements
+2. Update elements
 3. Update attributes
 4. Save all new images in the folder named images (all images regardless of Tag Library are in the same folder)
 5. Make a “commit” to Github and the Documentation Team will make the accept and add the updates to the repository and make the transformations needed for the documents.
+
 ## Workflow for transformation
+
 * All transformations is found in the folder transformation.
 * It is important to not move files around, let them stay in the folder they are!
 * All namespaces used for examples needs to be in the header of the transformations to work. Add the namespace and also the namespace prefix in the exclude-result-prefixes of the stylesheet header.
