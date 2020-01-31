@@ -71,7 +71,7 @@ Image!!!!
 * All transformations is found in the folder transformation.
 * It is important to not move files around, let them stay in the folder they are!
 * All namespaces used for examples needs to be in the header of the transformations to work. Add the namespace and also the namespace prefix in the exclude-result-prefixes of the stylesheet header.
-* Karin has being using Oxygen for the transformations. For the transformation the built in FOP-processor has been used in combination with Saxon 6.5.5. 
+* Karin has being using Oxygen for the transformations. For the transformation the built in FOP-processor has been used in combination with Saxon 6.5.5.
 
 1. For creating the resulting documents you need to have the whole Tag Library in one document. This can be created by running the transformation named, “CreateOneFile.xsl”. You save the result in the tei-folder and use this document as the document you run the transformations on.
 2. For creating the PDF, run the transformation named “Taglibrary2pdf.xsl” and save the result.
