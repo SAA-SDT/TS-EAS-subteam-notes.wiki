@@ -16,7 +16,7 @@ Teams work internally on their team charge and then prepare a short report on th
 
 Teams are encouraged to bring controversial issues or questions for discussion to the Committee to seek additional input. 
 
-Members of TS-EAS are required to be part of at least one sub-team and participate actively in sub-team meetings. Depending on the sub-team's activities, the number and frequency of sub-team meetings may vary quite a bit.
+Members of TS-EAS are required to be part of at least one sub-team and participate actively in sub-team meetings. Depending on the sub-team's activities, the number and frequency of sub-team meetings may vary quite a bit. The best modes of communication, work structure, and meeting frequency will be decided among the sub-team members.
 
 
 ## Current Standing Sub-Teams
