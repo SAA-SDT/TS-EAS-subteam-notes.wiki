@@ -10,10 +10,15 @@ Participation in meetings is essential. If a member cannot make a virtual meetin
 
 In-person meetings are scheduled by the co-chairs through SAA channels in the months leading up to the Annual Meeting.
 
+Month-to-month activities of TS-EAS occur in sub-teams.
+
+TS-EAS members attend virtual meetings of their sub-teams throughout the calendar year, with frequency and duration to be decided by the sub-team according to their needs.
+
+**TS-EAS members are required to join and work with at least one sub-team.**
+See the [Sub-Teams and Charges page](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Sub-Teams-and-Charges) for more information.
+
 # Meeting Minutes
 
-Minutes from the quarterly meetings, taken by the secretary, will be made available through GitHub, and on the TS-EAS shared Google Drive.
+Minutes from the quarterly meetings of the whole TS-EAS, taken by the secretary, will be made available through GitHub, and on the TS-EAS shared Google Drive.
 
-# Statement on Openness
-
-**Under construction**
+Minutes and working documents from each of the sub-teams will be made available through GitHub, and on the TS-EAS shared Google Drive.
