@@ -18,6 +18,12 @@ Teams are encouraged to bring controversial issues or questions for discussion t
 
 Members of TS-EAS are required to be part of at least one sub-team and participate actively in sub-team meetings. Depending on the sub-team's activities, the number and frequency of sub-team meetings may vary quite a bit. The best modes of communication, work structure, and meeting frequency will be decided among the sub-team members.
 
+## Reporting Duties
+
+Though they are encouraged to communicate whenever necessary, teams are required to report their activities on at least a quarterly basis to TS-EAS as a whole for members' review:
+
+* Brief activity reports distributed prior to all three virtual meetings
+* Annual report distributed prior to annual in-person meeting at the SAA Annual Meeting
 
 ## Current Standing Sub-Teams
 
@@ -39,10 +45,3 @@ The Schema team maintains and updates the EAD3 and EAC-CPF XML schemas, as well 
 ## Current Ad Hoc Teams
 
 * Re-formation of a Related Standards team to respond to Records in Contexts (RiC) is currently under discussion, but likely will not go through.
-
-## Reporting Duties
-
-Though they are encouraged to communicate whenever necessary, teams are required to report their activities on at least a quarterly basis to TS-EAS as a whole for members' review:
-
-* Brief activity reports distributed prior to all three virtual meetings
-* Annual report distributed prior to annual in-person meeting at the SAA Annual Meeting
