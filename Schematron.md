@@ -8,7 +8,7 @@ At the same time, it differs with how the Schematron rules are called by the XML
 ## Your own Schematron rules
 You put your rules in its own Schematron document which with the added line <extends href="Name of Schematron document.sch"/> calls the Schematron documents which is being extended. Replace “Name of Schematron document” with the name of the Schematron document. For the calling of the EAD3 validation extending information XML-documents its important to have them all in the same catalog as you have downloaded them from either http://www.loc.gov/ead/ead3schema.html or https://github.com/SAA-SDT/EAD3 and https://github.com/SAA-SDT/EAD3/tree/master/schematron .
 
-IMAGE
+![Image showing the linking between scheamtron documents](https://github.com/SAA-SDT/TS-EAS-subteam-notes/blob/master/Images/SchematronEAD3.jpg)
 
 On the left we have the extension document ”FGS_ead3.sch”. which extends the validation rules from ”ead3.sch” which in its turn uses value lists created by ISO called in the code.
 
