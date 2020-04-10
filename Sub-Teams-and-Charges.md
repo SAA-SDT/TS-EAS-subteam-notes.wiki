@@ -40,7 +40,7 @@ The EAC-F team is responsible for exploring the potential for a companion standa
 **Under Construction** -New charge proposal.
 
 * **Schema:**
-The Schema team maintains and updates the EAD3 and EAC-CPF XML schemas, as well as any other allied schemas adopted by TS-EAS. Ongoing responsibilities include updating and revising schemas per requests sent from allied teams (EAD and EAC-CPF, responding to any bug reports submitted by the community, creating new schemas as required, maintaining documentation on schema development and design decisions, and sharing tools, documentation and meeting minutes with the wider archival community.
+The Schema team maintains and updates the EAD3 and EAC-CPF XML schemas, as well as any other allied schemas adopted by TS-EAS. Ongoing responsibilities include updating and revising schemas per requests sent from allied teams (EAD and EAC-CPF), responding to any bug reports submitted by the community, creating new schemas as required, maintaining documentation on schema development and design decisions, and sharing tools, documentation and meeting minutes with the wider archival community.
 
 ## Current Ad Hoc Teams
 
