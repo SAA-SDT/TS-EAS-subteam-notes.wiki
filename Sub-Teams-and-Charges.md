@@ -36,8 +36,8 @@ The EAC-CPF team collects and discusses open and outstanding issues in EAC-CPF. 
 * **EAC-F:**
 The EAC-F team is responsible for exploring the potential for a companion standard to represent the content from ISDF, its relationship to other companion standards such as EAD, EAC-CPF and RiC, assessment of beta standards and the results of the 2013 Brussels meeting, and ultimately to make a recommendation to TS-EAS on the development of an XML schema for functions.  
 
-* **Documentation and Outreach:**
-**Under Construction** -New charge proposal.
+* **Outreach and Communications:**
+The Outreach and COmmunications team is responsible for promoting broader awareness of TS-EAS' activities and its work plans, across a range of key stakeholders and audiences. In addition to coordinating closely with other TS-EAS teams, the Outreach and Communications team liaises with the Encoded Archival Standards (EAS) Section leadership on communications, education, and outreach plans.
 
 * **Schema:**
 The Schema team maintains and updates the EAD3 and EAC-CPF XML schemas, as well as any other allied schemas adopted by TS-EAS. Ongoing responsibilities include updating and revising schemas per requests sent from allied teams (EAD and EAC-CPF), responding to any bug reports submitted by the community, creating new schemas as required, maintaining documentation on schema development and design decisions, and sharing tools, documentation and meeting minutes with the wider archival community.
