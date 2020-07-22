@@ -23,7 +23,7 @@ Members of TS-EAS are required to be part of at least one sub-team and participa
 Though they are encouraged to communicate whenever necessary, teams are required to report their activities on at least a quarterly basis to TS-EAS as a whole for members' review:
 
 * Brief activity reports distributed prior to all three virtual meetings
-* Annual report distributed prior to annual in-person meeting at the SAA Annual Meeting
+* Annual report distributed prior to in-person meeting at the SAA Annual Meeting
 
 ## Current Standing Sub-Teams
 
