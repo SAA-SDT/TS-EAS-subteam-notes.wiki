@@ -93,4 +93,4 @@ Trello is a web based Kanban style list making application which can be connecte
 <h4>How to connect Trello and GitHub</h4>
 
 
-<h4>[https://blog.trello.com/github-and-trello-integrate-your-commits](https://blog.trello.com/github-and-trello-integrate-your-commits) </h4>
+[https://blog.trello.com/github-and-trello-integrate-your-commits](https://blog.trello.com/github-and-trello-integrate-your-commits)
