@@ -8,7 +8,7 @@ During the major revision of EAC-CPF (originally released in 2010, and revised s
 
 This document will be reviewed and updated, as necessary, based on feedback from the Committee (TS-EAS) and the Community, which includes archivists, software implementers, and anyone who interacts with the EAS schemas directly or the files associated with those schemas.
 
-## Schemas
+## Schema Principles
 
 ### 1. Simplicity comes first.
 
@@ -78,7 +78,7 @@ This document will be reviewed and updated, as necessary, based on feedback from
 * Updates to existing as well as emerging related standards may be explored by the Committee with regard to their relationship to and potential impact on EAS.
 * When defining new elements and attributes, the Committee will look at related standards for inspiration and may decide to adopt existing solutions rather than creating their own.
 
-## Documentation
+## Documentation Principles
 
 ### 1. Documentation should be published online and made available under the terms of an open licence. 
 
