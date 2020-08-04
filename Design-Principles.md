@@ -34,7 +34,7 @@ This document will be reviewed and updated, as necessary, based on feedback from
 
 #### Examples
 
-* Feature requests can be submitted via GitHub directly or via the webform on the EAS microsite. Furthermore, TS-EAS has agreed an annual rolling revision cycle for clarity in timings.
+* Feature requests can be submitted via GitHub directly or via the webform on the EAS microsite. Furthermore, TS-EAS has agreed on an annual rolling revision cycle to ensure a predictable release schedule.
 * The release of EAD3 version 1.1.1 was a “patch” release that included backwards compatible bug fixes. For more information about the semantic versioning scheme, see the [Semantic Versioning website](https://semver.org)
 
 ### 3. The schemas exist, first and foremost, to allow the Community to validate and share archival description, which should in turn adhere to archival descriptive standards.
