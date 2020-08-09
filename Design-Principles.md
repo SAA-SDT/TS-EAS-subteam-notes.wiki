@@ -49,7 +49,7 @@ This document will be reviewed and updated, as necessary, based on feedback from
 ### 4. Readability matters, especially since our Community is a community of people.
 
 * To help implementers as well as developers, the names of elements and attributes should be easy to read and to type.
-* Elements and attribute names are defined using a consistent naming scheme.
+* Element and attribute names are defined using a consistent naming scheme (e.g. camelCase).
 * Elements and attributes are defined with English-language names.
 * The schemas will not reuse the same name for both an attribute and an element. 
 
