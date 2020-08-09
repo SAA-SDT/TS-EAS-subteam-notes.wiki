@@ -22,7 +22,7 @@ This document will be reviewed and updated, as necessary, based on feedback from
 #### Examples 
 
 * Each element will be defined once, rather than multiple times in multiple places.
-* ```<recordId>``` is currently has the NMTOKEN datatype in EAC-CPF 1.0, while EAD3 allows any text. In the context of reconciling both EAS, EAC-CPF will move towards the more open data type of EAD3.
+* The element ```<recordId>``` currently has the NMTOKEN datatype in EAC-CPF 1.0, while EAD3 allows any text. In the context of reconciling both EAS, EAC-CPF will move to a more open datatype.
 * We opted not to add "xlink" to EAC-CPF and to define a subset of xlink-link attributes instead. The “xlink” attribute namespace was previously removed from EAD3.
 
 ### 2. Community needs are tied with (and tied to) the first principle.
