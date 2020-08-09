@@ -14,7 +14,7 @@ This document will be reviewed and updated, as necessary, based on feedback from
 
 * The reason that simplicity is of such importance is because the Committee recognizes the high costs involved with implementing encoding standards. Therefore, our primary objective is to minimize the differences of the schemas that are managed by TS-EAS.
 * Define as few elements and attributes as possible to lower costs related to implementation, training, and maintenance.
-* When choosing data types for elements and attributes, the schemas should favor the least restrictive but nevertheless most sensible option;
+* When choosing data types for elements and attributes, the schemas should favor the least restrictive but nevertheless most sensible option.
 * To ensure consistency, the schemas should be developed together rather than separately.
 * Use non-EAS namespaces sparingly;
 * But use external namespaces if another domain is to be included that is significantly outside the scope of archival description.
