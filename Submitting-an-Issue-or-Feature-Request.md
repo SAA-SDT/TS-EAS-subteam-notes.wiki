@@ -8,7 +8,7 @@ Requests may be submitted using the form linked from the Encoded Archival Descri
 The Web form is available at (https://www2.archivists.org/standards/TS-EAS-report-an-issue).
 
 ## GitHub
-Requests may also be directly in GitHub under the relevant standard. For example, issues and feature requests for Encoded Archival Description should be submitted under EAD3 (https://github.com/SAA-SDT/EAD3/issues), or under EAC-CPF (https://github.com/SAA-SDT/eac-cpf-schema/issues). Submissions should include the following information: 
+Requests may also be directly in GitHub under the relevant standard. For example, issues and feature requests for Encoded Archival Description should be submitted under EAD3, or under EAC-CPF. Submissions should include the following information: 
 * Name and institution of reporter
 * Desired change
 * Suggested solution
@@ -16,7 +16,10 @@ Requests may also be directly in GitHub under the relevant standard. For example
 * Institutional context
 * Operating environment
 
-A template for issue reports is available at (https://github.com/SAA-SDT/EAD3/issues/new).
+Submission templates are available at under each standard at the following links: 
+* EAD3 (https://github.com/SAA-SDT/EAD3/issues/new)
+* EAC-CPF (https://github.com/SAA-SDT/eac-cpf-schema/issues/new)
+* Tag libraries (https://github.com/SAA-SDT/EAS-TagLibraries/issues/new)
 
 ## Review Process
 The appropriate team of TS-EAS will review and evaluate requests as they are received, seek additional information when necessary, and conduct discussion of requests in GitHub issue threads.
