@@ -3,7 +3,7 @@ The Technical Subcommittee on Encoded Archival Standards (TS-EAS) addresses comm
 A brief tutorial about this process is available.
 
 ## Webform
-Requests may be submitted using the form on the Encoded Archival Description website for any of the standards maintained by TS-EAS. Submissions should detail the issue, including information on reproducing the bug and your institutional operating environment. Suggestions for rectifying the issue may also be included. This information will then be transferred to GitHub by the subcommittee for tracking purposes.
+Requests may be submitted using the form linked from the Encoded Archival Description or Encoded Archival Context-Corporate bodies, Persons, and Families websites for any of the standards maintained by TS-EAS. Submissions should detail the issue, including information on reproducing the bug and your institutional operating environment. Suggestions for rectifying the issue may also be included. This information will then be transferred to GitHub by the subcommittee for tracking purposes.
 
 The Web form is available at (https://www2.archivists.org/standards/TS-EAS-report-an-issue).
 
