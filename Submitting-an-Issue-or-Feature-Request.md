@@ -1,6 +1,8 @@
 The Technical Subcommittee on Encoded Archival Standards (TS-EAS) addresses community-submitted requests on an ongoing basis. We welcome requests from the community for bug fixes or new features for consideration, submitted through the following channels described below.
 
-A brief tutorial about this process is available.
+A brief tutorial about this process is available on [SAA's YouTube Channel](https://youtu.be/DKe1R35EQ3k).
+
+[![Video: How to Submit a Bug Report or Feature Request for EAD and EAC-CPF](http://img.youtube.com/vi/DKe1R35EQ3k/0.jpg)](https://youtu.be/DKe1R35EQ3k "How to Submit a Bug Report or Feature Request for EAD and EAC-CPF")
 
 ## Web form
 Requests may be submitted using the Web form at (https://www2.archivists.org/standards/TS-EAS-report-an-issue). The form is also available on the EAD and EAC-CPF websites. Submissions should detail the issue, including information on reproducing the bug and your institutional operating environment. Suggestions for rectifying the issue may also be included. This information will then be transferred to GitHub by the subcommittee for tracking purposes.
