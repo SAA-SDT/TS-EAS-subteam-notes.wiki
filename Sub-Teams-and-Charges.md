@@ -44,4 +44,4 @@ The Schema team maintains and updates the EAD3 and EAC-CPF XML schemas, as well 
 
 ## Current Ad Hoc Teams
 
-* Re-formation of a Related Standards team to respond to Records in Contexts (RiC) is currently under discussion, but likely will not go through.
+* Re-formation of a Related Standards team to respond to Records in Contexts (RiC) is currently under discussion, but feedback specifically for RiC will likely be handled as a joint effort led by the Standards Committee.
