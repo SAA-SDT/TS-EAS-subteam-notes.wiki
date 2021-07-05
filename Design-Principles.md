@@ -66,17 +66,34 @@ This document will be reviewed and updated, as necessary, based on feedback from
 * Additional XML validation options that cannot be easily defined or maintained in the core schemas will be supplied with Schematron.
 * Encourage implementers to create their own local validation rules that restrict, rather than expand, the core schemas.
 
-### 7. The schemas are free to use without restrictions on their use.
+### 7. Value lists populated from external sources will be maintained for the current version only.
+
+* The TS-EAS schemas may include value lists with constraints from external sources to enable validation against those standards.
+* As the external sources evolve, their value lists change. Therefore, the value lists that are populated from external sources will be maintained by TS-EAS only up until the point that a new major version of an EAS schema is released.
+* Updates of value lists populated from external sources in the current schemas will be carried out on a yearly basis as part of the [rolling revision cycle for minor revisions](https://github.com/SAA-SDT/TS-EAS-subteam-notes/blob/master/rolling-revision-cycle.md).
+
+#### Examples
+
+* Value lists populated from external sources currently include codes for country (ISO 3166-1), language (ISO 639-1, 639-2, and 639-3), and script (ISO 15924).
+
+### 8. The schemas are free to use without restrictions on their use.
 
 * The schemas are published online.
 * The EAS schemas are currently serialized in RNG and XSD formats, both of which can be utilized with cost-free software.
 * The schemas are released under a CC0 license.
 
-### 8. The schemas will be revised, not in isolation, but in the context of related standards as well as changing technologies.
+### 9. The schemas will be revised, not in isolation, but in the context of related standards as well as changing technologies.
 
 * Additional EAS schema serializations may be explored by the Committee and provided if requested by the Community.
 * Updates to existing as well as emerging related standards may be explored by the Committee with regard to their relationship to and potential impact on EAS.
 * When defining new elements and attributes, the Committee will look at related standards for inspiration and may decide to adopt existing solutions rather than creating their own.
+
+### 10. Only the current version is supported.
+
+* The current version is found in the main branch of the schema repositories on GitHub and on the standard’s publication page. 
+* When a major revision of a schema is approved, any previous versions of that schema will be put into read-only mode.
+* Schemas that are in read-only mode will no longer be updated, but they will remain available online.
+* In conjunction with the release of a schema after a major revision, the predecessor schema's constraints originating from external sources will be removed.
 
 ## Documentation Principles
 
