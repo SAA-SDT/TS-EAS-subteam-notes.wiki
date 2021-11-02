@@ -17,6 +17,7 @@ Rules and policies for revising tag libraries: [https://github.com/SAA-SDT/EAS-T
 * Provide Documentation Team with a key editorial contact (or contacts), including name, affiliation, e-mail, and phone number.  This information will be posted with the link to translation
 * We ask that you utilize our preferred method to maintaining the source files in GitHub, but not absolutely required 
 * Follow the EAD and/or EAC-CPF main GitHub repo, so you are aware of version changes and updates to the English versions of the Tag Library
+* Use the TEI lite schema developed for the Tag Libraries [TL-teiliteSchema.rng](https://github.com/SAA-SDT/EAS-TagLibraries/blob/master/schema/TL-teiliteSchema.rng).
 * Maintain a stable link to the translated document
 * Let the Documentation Team know if you are no longer able to actively maintain the documentation
 
