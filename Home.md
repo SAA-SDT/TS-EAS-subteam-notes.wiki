@@ -15,3 +15,7 @@ The official by-laws and procedures of TS-EAS, as posted on the SAA website. The
 ### Statement on Openness
 
 **Under construction**
+
+### Sub Team
+
+The work in TS EAS is carried out within sub teams. The team setup is described [here](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Sub-Teams-and-Charges)
