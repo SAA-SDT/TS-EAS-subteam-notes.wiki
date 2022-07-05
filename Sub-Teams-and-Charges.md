@@ -27,21 +27,12 @@ Though they are encouraged to communicate whenever necessary, teams are required
 
 ## Current Standing Sub-Teams
 
-* **EAD:**
-The EAD Team maintains and supports the usage of Encoded Archival Description. This includes fixing bugs in EAD3, considering and implementing requests from the community, maintaining documentation, and communicating with the EAD user community.
-
-* **EAC-CPF:**
-The EAC-CPF team collects and discusses open and outstanding issues in EAC-CPF. This includes fixing bugs in EAC-CPF, communicating with the EAC-CPF user community, and currently, a major revision cycle. 
-
-* **EAC-F:**
-The EAC-F team is responsible for exploring the potential for a companion standard to represent the content from ISDF, its relationship to other companion standards such as EAD, EAC-CPF and RiC, assessment of beta standards and the results of the 2013 Brussels meeting, and ultimately to make a recommendation to TS-EAS on the development of an XML schema for functions.  
-
-* **Outreach and Communications:**
-The Outreach and Communications team is responsible for promoting broader awareness of TS-EAS' activities and its work plans, across a range of key stakeholders and audiences. In addition to coordinating closely with other TS-EAS teams, the Outreach and Communications team liaises with the Encoded Archival Standards (EAS) Section leadership on communications, education, and outreach plans.
-
-* **Schema:**
-The Schema team maintains and updates the EAD3 and EAC-CPF XML schemas, as well as any other allied schemas adopted by TS-EAS. Ongoing responsibilities include updating and revising schemas per requests sent from allied teams (EAD and EAC-CPF), responding to any bug reports submitted by the community, creating new schemas as required, maintaining documentation on schema development and design decisions, and sharing tools, documentation and meeting minutes with the wider archival community.
+* **[EAD](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/EAD-Sub-Team)** 
+* **[EAC-CPF](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/EAC-CPF-Sub-Team)**
+* **[EAC-F](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/EAC-F-Sub-Team)**
+* **[Outreach and Communications](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Outreach-and-Communications-Sub-Team)**
+* **[Schema](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Schema-Sub-Team)**
 
 ## Current Ad Hoc Teams
 
-* Re-formation of a Related Standards team to respond to Records in Contexts (RiC) is currently under discussion, but feedback specifically for RiC will likely be handled as a joint effort led by the Standards Committee.
+* Re-formation of a Related Standards team to respond to Records in Contexts (RiC) has been discussed, and feedback work have been led by the Standards Committee.
