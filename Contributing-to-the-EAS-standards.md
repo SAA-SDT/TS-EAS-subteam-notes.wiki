@@ -1,0 +1,2 @@
+# Contributions
+It is possible to contribute to the work of TS-EAS regarding the EAS standards by adding [submitting issues and feature requests](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Submitting-an-Issue-or-Feature-Request).
