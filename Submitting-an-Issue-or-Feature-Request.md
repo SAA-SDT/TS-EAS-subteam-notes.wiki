@@ -17,8 +17,7 @@ Requests may also be directly in GitHub under the relevant standard. For example
 * Operating environment
 
 Submission templates are available at under each standard at the following links: 
-* EAD3 (https://github.com/SAA-SDT/EAD3/issues/new)
-* EAC-CPF (https://github.com/SAA-SDT/eac-cpf-schema/issues/new)
+* Schemas (https://github.com/SAA-SDT/eas-schemas/issues/new?assignees=&labels=&projects=&template=eas-related-issues.md&title=)
 * Tag libraries (https://github.com/SAA-SDT/EAS-TagLibraries/issues/new)
 
 ## Review Process
