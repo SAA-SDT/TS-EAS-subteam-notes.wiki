@@ -18,14 +18,14 @@ The official by-laws and procedures of TS-EAS, as posted on the SAA website. The
 On the SAA webpage TS-EAS are described in these [locations](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/TS-EAS-on-SAA).
 
 ## Other important TS-EAS documents
-* TS-EAS have decided upon these internal rules for [meetings and procedures](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Meeting-Policies-and-Procedures)
-* TS-EAS develops and maintain the standards following these [Design Principles](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Design-Principles)
-* TS-EAS have developed a description on how to [use Schematron with the EAS standards](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Schematron)
-* TS-EAS have developed a description on how to [submit issues and feature requests](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Submitting-an-Issue-or-Feature-Request)
-* TS-EAS have developed a description on how to [make an translation of a TL](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Translation-of-Tag-Libriaries)
-* TS-EAS have developed a description of the [workflow for the TL's](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Workflow-for-Tag-Library-and-transformations)
-* TS-EAS have developed a description of the [revision process](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Workflow-for-TS-EAS-standards-revision-in-GitHub)
-* TS-EAS have developed a description of how to [contribute to the EAS standards](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Contributing-to-the-EAS-standards)
+* TS-EAS has decided upon these internal rules for [meetings and procedures](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Meeting-Policies-and-Procedures)
+* TS-EAS develops and maintains the standards following these [Design Principles](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Design-Principles)
+* TS-EAS has developed a description on how to [use Schematron with the EAS standards](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Schematron)
+* TS-EAS has developed a description on how to [submit issues and feature requests](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Submitting-an-Issue-or-Feature-Request)
+* TS-EAS has developed a description on how to [make an translation of a TL](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Translation-of-Tag-Libriaries)
+* TS-EAS has developed a description of the [workflow for the TL's](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Workflow-for-Tag-Library-and-transformations)
+* TS-EAS has developed a description of the [revision process](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Workflow-for-TS-EAS-standards-revision-in-GitHub)
+* TS-EAS has developed a description of how to [contribute to the EAS standards](https://github.com/SAA-SDT/TS-EAS-subteam-notes/wiki/Contributing-to-the-EAS-standards)
 ### Statement on Openness
 
 **Under construction**
